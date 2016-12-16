@@ -1,4 +1,11 @@
-## Starting, Implementing, and Merging a New Feature
+## Overview: Starting, Implementing, and Merging Changes to the Code Base
+* When changes are needed (e.g., a new feature, a bug fix), a new branch should be created to deal with it appropriately
+   * Under normal circumstances, the master branch should _never_ be committed to directly!
+* A branch can be created on the GitHub (i.e., origin) repository and cloned locally onto your machine
+* Changes are reflected on the repository by adding and committing files
+* Changes are reflected on the origin repository when commits are _pushed_ from a local machine to the origin repository
+* When changes of a branch are finished and there are no merge conflicts, a pull request from the branch to master is submitted
+* After a sufficient number of people code review the pull request and any additional changes are accounted for, the pull request can be safely approved
 
 ## Cloning the GitHub Repository
 ```
