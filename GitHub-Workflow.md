@@ -23,6 +23,7 @@ git clone https://github.com/andrewtran1995/gold-project.git
 git fetch // fetches and updates list of branches
 git checkout nameOfBranch // for branch feature/my_feature, nameOfBranch == feature/my_feature ... there is no need to prepend "origin/"!
 ```
+* StackOverflow: [How to check out a remote Git branch?](http://stackoverflow.com/questions/1783405/how-to-check-out-a-remote-git-branch)
 
 ## Committing and Pushing Changes
 * Changes you make to the local copy of your branch should be **committed** on a regular basis, so other people viewing your code can see how it changed over time
